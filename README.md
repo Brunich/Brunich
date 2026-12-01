@@ -1,6 +1,6 @@
 # Bruno Salas Rodríguez
 
-Estudiante de Ingeniería en Software en la UANL. He trabajado en herramientas web, de datos, como tambien automatizaciónes y juegos 2D/3D.
+Estudiante de Ingeniería en Software en la UANL. He trabajado en herramientas web y de datos, en automatizaciones y en juegos 2D/3D.
 
 [Portafolio](https://bruno-portfolio-azure.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bruno-salas-969b78282/) · brunich99@gmail.com · Monterrey, México
 
